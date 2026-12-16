@@ -2,6 +2,12 @@
 Object detection mechanism using Yolov8over over surface of solar panel
 
 
+o Developed a Flutter application using YOLOv8 for AI-powered MP4 video 
+object detection.  
+o Built a Python/Flask backend with Firebase Storage and MongoDB for 
+asynchronous media processing.
+
+
 
 The use of artificial intelligence has significantly improved object
 detection in today&#39;s world. It has become a valuable tool for efficiently solving real-
